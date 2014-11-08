@@ -3,8 +3,8 @@ library(tools)
 setwd("Z:/R/src/contrib")
 write_PACKAGES(type="source")
 
-setwd("Z:/R/bin/windows/contrib/3.0")
-write_PACKAGES()
+# setwd("Z:/R/bin/windows/contrib/3.0")
+# write_PACKAGES()
 
 setwd("Z:/R/bin/windows/contrib/3.1")
 write_PACKAGES()
