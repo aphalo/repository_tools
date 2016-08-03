@@ -1,15 +1,15 @@
 library(tools)
 
-setwd("L:/aphalo/Documents/photoCRAN/src/contrib")
+setwd("D:/aphalo/Documents/photoCRAN/src/contrib")
 write_PACKAGES(type="source", verbose = TRUE)
 
 # setwd("L:/aphalo/Documents/photoCRAN/bin/windows/contrib/3.1")
 # write_PACKAGES(type = "win.binary", verbose = TRUE)
 
-setwd("L:/aphalo/Documents/photoCRAN/bin/windows/contrib/3.2")
-write_PACKAGES(type = "win.binary", verbose = TRUE)
+# setwd("D:/aphalo/Documents/photoCRAN/bin/windows/contrib/3.2")
+# write_PACKAGES(type = "win.binary", verbose = TRUE)
 
-setwd("L:/aphalo/Documents/photoCRAN/bin/windows/contrib/3.3")
+setwd("D:/aphalo/Documents/photoCRAN/bin/windows/contrib/3.3")
 write_PACKAGES(type = "win.binary", verbose = TRUE)
 
 # photobiology_packages <- c("photobiologyAll", "photobiologygg")
