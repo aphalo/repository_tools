@@ -6,10 +6,10 @@ dependencies_with_maintainers <-
     ## trigger chooseCRANmirror() if required, so it's usable here:
     description <- sprintf("%s/web/packages/packages.rds",
                            getOption("repos")["CRAN"])
-    con <- if(substring(description, 1L, 7L) == "file://")
-      file(description, "rb")
+    if(substring(description, 1L, 7L) == "file://")
+      con <- file(description, "rb")
     else
-      url(description, "rb")
+      con <- url(description, "rb")
     on.exit(close(con))
     db <- readRDS(gzcon(con))
     rownames(db) <- NULL
@@ -31,6 +31,8 @@ dependencies_with_maintainers("photobiologyLEDs")
 dependencies_with_maintainers("photobiologyPlants")
 dependencies_with_maintainers("ggspectra")
 dependencies_with_maintainers("ggpmisc")
+dependencies_with_maintainers("ggpp")
+dependencies_with_maintainers("gginnards")
 
 dependencies_with_maintainers("photobiology", reverse = FALSE)
 dependencies_with_maintainers("photobiologyWavebands", reverse = FALSE)
@@ -40,3 +42,5 @@ dependencies_with_maintainers("photobiologyLEDs", reverse = FALSE)
 dependencies_with_maintainers("photobiologyPlants", reverse = FALSE)
 dependencies_with_maintainers("ggspectra", reverse = FALSE)
 dependencies_with_maintainers("ggpmisc", reverse = FALSE)
+dependencies_with_maintainers("ggpp", reverse = FALSE)
+dependencies_with_maintainers("gginnards", reverse = FALSE)

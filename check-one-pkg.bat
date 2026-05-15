@@ -1,1 +1,1 @@
-R --on-init-file CMD check --as-cran ../*.tar.gz
+R --no-init-file CMD check --as-cran ../*.tar.gz
