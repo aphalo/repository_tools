@@ -1,7 +1,7 @@
+
 dependencies_with_maintainers <-
   function(packages, which = c("Depends", "Imports", "Suggests", "LinkingTo"),
-           recursive = FALSE, reverse = TRUE)
-  {
+           recursive = FALSE, reverse = TRUE) {
     contrib.url(getOption("repos")["CRAN"], "source")
     ## trigger chooseCRANmirror() if required, so it's usable here:
     description <- sprintf("%s/web/packages/packages.rds",
@@ -20,7 +20,7 @@ dependencies_with_maintainers <-
     rdepends <- sort(unique(unlist(rdepends)))
     pos <- match(rdepends, db[, "Package"], nomatch = 0L)
     
-    db[pos, c("Package", "Version", "Maintainer")]
+    print(db[pos, c("Package", "Version", "Maintainer")])
   }
 
 dependencies_with_maintainers("photobiology")
